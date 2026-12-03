@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+networkx
+plotly
+reportlab
+dnspython
+beautifulsoup4
+joblib

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+mailsentinel.db
+*.eml
+.env
+.env.*
+.streamlit/secrets.toml
+data/dataset/public_email.csv
+data/dataset/
